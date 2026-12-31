@@ -1,1 +1,1 @@
-window.publiiStaticSearchVersionCallback({"version":1,"checksum":"452bfb0e705685dbf5d6b2a5f08bf721"});
+window.publiiStaticSearchVersionCallback({"version":1,"checksum":"e3252cc3dff1d9e660ff7675a710cc3b"});
